@@ -1,0 +1,59 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0 0.6rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  color: var(--text-h);
+}
+
+.status0 {
+  background: var(--received);
+}
+
+.status1 {
+  background: var(--in-review);
+}
+
+.status2 {
+  background: var(--completed);
+}
+
+.advance {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.advance:disabled {
+  border-color: var(--border);
+  color: var(--border);
+  cursor: not-allowed;
+}
+
+.error {
+  margin: 0.25rem 0 0;
+  color: var(--error);
+  font-size: 0.875rem;
+}
+
+.message {
+  padding: 1rem;
+  border-radius: 6px;
+  background: var(--surface);
+}
